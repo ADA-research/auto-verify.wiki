@@ -1,11 +1,25 @@
-| Verifier | onnx | vnnlib | MNIST | CIFAR | GPU |
-| --------- | --------- | --------- | --------- | --------- | --------- |
-| oval-bab | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| nnenum | :heavy_check_mark:  | :heavy_check_mark:  | - | - | - |
-| Verinet | :heavy_check_mark:  | :heavy_check_mark:  | - | - | - |
-| Venus | :heavy_check_mark:  | :heavy_check_mark:  | - | - | - |
-| Neurify | - | - | - | - | - |
-| Marabou | - | - | - | - | - |
-| ERAN | - | - | - | - | - |
-| MN-BaB | - | - | - | - | - |
+# oval-bab
+Parameters: https://github.com/oval-group/oval-bab/blob/main/tools/bab_tools/bab_runner.py
+
+# nnenum
+Parameters: https://github.com/stanleybak/nnenum/blob/master/src/nnenum/nnenum.py
+
+# Verinet
+Parameters: https://github.com/vas-group-imperial/VeriNet/blob/main/verinet/util/config.py
+
+# Venus
+Parameters:
+
+# Neurify
+Parameters:
+
+# Marabou
+Parameters:
+
+# ERAN
+Parameters:
+
+# MN-BaB
+Parameters:
+
 
