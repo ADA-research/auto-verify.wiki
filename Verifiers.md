@@ -8,7 +8,7 @@ Parameters: https://github.com/stanleybak/nnenum/blob/master/src/nnenum/nnenum.p
 Parameters: https://github.com/vas-group-imperial/VeriNet/blob/main/verinet/util/config.py
 
 # Venus
-Parameters:
+Parameters: https://github.com/vas-group-imperial/venus2/blob/main/venus/common/configuration.py
 
 # Neurify
 Parameters:
