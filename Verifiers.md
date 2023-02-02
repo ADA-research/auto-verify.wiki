@@ -4,7 +4,7 @@ Parameters: https://github.com/oval-group/oval-bab/blob/main/tools/bab_tools/bab
 vnn-comp scripts: https://github.com/oval-group/oval-bab/tree/main/vnncomp_scripts
 
 # [nnenum](https://github.com/stanleybak/nnenum)
-Parameters: https://github.com/stanleybak/nnenum/blob/master/src/nnenum/nnenum.py
+Parameters: https://github.com/stanleybak/nnenum/blob/cf7c0e72c13543011a7ac3fbe0f5c59c3aafa77e/src/nnenum/settings.py
 
 vnn-comp scripts: https://github.com/stanleybak/nnenum/tree/master/vnncomp_scripts
 
